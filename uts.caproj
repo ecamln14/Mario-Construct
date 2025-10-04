@@ -1,0 +1,1516 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2project>
+    <name>uts</name>
+    <description></description>
+    <version>1.0.0.0</version>
+    <author></author>
+    <author-email></author-email>
+    <author-website>http://</author-website>
+    <app-id>com.mycompany.myapp</app-id>
+    <unique-id>2m2oqhlgof90t</unique-id>
+    <saved-with-version>27700</saved-with-version>
+    <used-plugins>
+        <plugin author="Scirra" id="Button" version="1">Button</plugin>
+        <plugin author="Scirra" id="Keyboard" version="1">Keyboard</plugin>
+        <plugin author="Scirra" id="Mouse" version="1">Mouse</plugin>
+        <plugin author="Scirra" id="Sprite" version="1">Sprite</plugin>
+        <plugin author="Scirra" id="Spritefont2" version="1">Sprite font</plugin>
+        <plugin author="Scirra" id="Text" version="1">Text</plugin>
+        <plugin author="Scirra" id="TextBox" version="1">Text box</plugin>
+        <plugin author="Scirra" id="TiledBg" version="1">Tiled Background</plugin>
+        <plugin author="Scirra" id="Tilemap" version="1">Tilemap</plugin>
+        <plugin author="Scirra" id="Touch" version="1">Touch</plugin>
+        <plugin author="Scirra" id="gamepad" version="1">Gamepad</plugin>
+    </used-plugins>
+    <used-behaviors>
+        <behavior author="Scirra" id="Bullet" version="1">Bullet</behavior>
+        <behavior author="Scirra" id="Flash" version="1">Flash</behavior>
+        <behavior author="Scirra" id="Platform" version="1">Platform</behavior>
+        <behavior author="Scirra" id="Sin" version="1">Sine</behavior>
+        <behavior author="Scirra" id="jumpthru" version="1">Jump-thru</behavior>
+        <behavior author="Scirra" id="scrollto" version="1">Scroll To</behavior>
+        <behavior author="Scirra" id="solid" version="1">Solid</behavior>
+    </used-behaviors>
+    <used-effects>
+        <effect author="Scirra" id="hardlight">Hard Light</effect>
+    </used-effects>
+    <configurations>
+        <configuration exporter-descname="HTML5" exporter-id="html5" name="HTML5" />
+    </configurations>
+    <window-size>
+        <width>1136</width>
+        <height>640</height>
+    </window-size>
+    <pixel-rounding>0</pixel-rounding>
+    <preview-effects>1</preview-effects>
+    <use-loader-layout>0</use-loader-layout>
+    <configuration-settings>
+        <prop name="Clear background">Yes</prop>
+        <prop name="Enable WebGL">On</prop>
+        <prop name="Fullscreen in browser">Letterbox scale</prop>
+        <prop name="Fullscreen scaling">High quality</prop>
+        <prop name="Loader style">Progress bar &amp; logo</prop>
+        <prop name="Orientations">Landscape</prop>
+        <prop name="Pause on unfocus">No</prop>
+        <prop name="Physics engine">Box2D asm.js</prop>
+        <prop name="Preview browser">NW.js</prop>
+        <prop name="Sampling">Linear</prop>
+        <prop name="Use high-DPI display">Yes</prop>
+    </configuration-settings>
+    <object-folder>
+        <object-type name="Tilemap" sid="474324612064427">
+            <plugin id="Tilemap" />
+            <texture original-source="C:\Construct\assets\701b8b8988c984203d698f8559f250b9.jpg" />
+            <tiles />
+        </object-type>
+        <object-type name="TiledBackground" sid="337390274579113">
+            <plugin id="TiledBg" />
+            <texture original-source="C:\Construct\assets\701b8b8988c984203d698f8559f250b9.jpg" />
+        </object-type>
+        <object-type name="tile" sid="177420077807702">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="344872843777925" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\tile3.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.976563" y="0.0234375" />
+                            <point x="1" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="BGGameCopy" sid="978945462812834">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="134501189220021" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501416" original-source="C:\Users\User\Downloads\mario\a227e24217f91a8453d650a1763bea84.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TiledBackground2Copy" sid="265904670826148">
+            <plugin id="TiledBg" />
+            <behaviors>
+                <behavior-type name="Solid" sid="276255106762677">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <texture original-source="C:\Construct\assets\tile2.png" />
+        </object-type>
+        <object-type name="tile2Copy" sid="201031363291962">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Jumpthru" sid="980492746190082">
+                    <behavior id="jumpthru" />
+                </behavior-type>
+                <behavior-type name="Solid" sid="315367279531667">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="519790692288952" speed="0">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\assets\tile13.png">
+                        <collision-poly>
+                            <point x="0.00390625" y="0.0322578" />
+                            <point x="0.535157" y="0" />
+                            <point x="0.976563" y="0.00537678" />
+                            <point x="1" y="1" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0.304688" y="0.580645" />
+                            <point x="0.09375" y="0.494624" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tile3" sid="213994636615983">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="2" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="398659995485874" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\assets\tile13.png">
+                        <collision-poly>
+                            <point x="0.0234375" y="0.0322581" />
+                            <point x="0.5" y="0" />
+                            <point x="1" y="0" />
+                            <point x="1" y="1" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0.304688" y="0.580645" />
+                            <point x="0.09375" y="0.494624" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\assets\tile15.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.5" y="0" />
+                            <point x="0.976563" y="0.0322581" />
+                            <point x="0.90625" y="0.494624" />
+                            <point x="0.695313" y="0.580645" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tile4Copy" sid="563516757676243">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Jumpthru" sid="431429481809975">
+                    <behavior id="jumpthru" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="642429243187355" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\assets\tile15.png">
+                        <collision-poly>
+                            <point x="0" y="0.00537612" />
+                            <point x="0.453125" y="0" />
+                            <point x="0.90625" y="0" />
+                            <point x="0.90625" y="0.494624" />
+                            <point x="0.695313" y="0.580645" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tile5Copy" sid="907136419334302">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="572283813632714">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="541582620091634" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\assets\tile3.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tile6" sid="870710615002754">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="610556483842284" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\assets\tile1.png">
+                        <collision-poly>
+                            <point x="0.0234375" y="0.0234375" />
+                            <point x="1" y="0" />
+                            <point x="1" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="player1" sid="523794925955664">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="key" sid="445850803764868" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="Platform" sid="290514660129117">
+                    <behavior id="Platform" />
+                </behavior-type>
+                <behavior-type name="Flash" sid="877975426240716">
+                    <behavior id="Flash" />
+                </behavior-type>
+                <behavior-type name="Jumpthru" sid="761731813633600">
+                    <behavior id="jumpthru" />
+                </behavior-type>
+                <behavior-type name="ScrollTo" sid="202200430195838">
+                    <behavior id="scrollto" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="stand" pingpong="0" repeatcount="1" repeatto="0" sid="672438742148760" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Player.png">
+                        <collision-poly>
+                            <point x="0.0454545" y="0.29375" />
+                            <point x="0.838384" y="0.221875" />
+                            <point x="0.909091" y="0.978125" />
+                            <point x="0.308081" y="0.98125" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="7" loop="1" name="walk" pingpong="0" repeatcount="1" repeatto="0" sid="398446920271965" speed="8">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk1.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk2.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk3.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk4.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk5.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk6.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk7.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="jump" pingpong="0" repeatcount="1" repeatto="0" sid="539683848295704" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\JUMP.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="fall" pingpong="0" repeatcount="1" repeatto="0" sid="611992607051577" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.503817" original-source="C:\Construct\assets\fall.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Keyboard" sid="770546343918987">
+            <plugin id="Keyboard" />
+        </object-type>
+        <object-type name="tbKananCopy" sid="528295413925143">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="515961118426640" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\tbKanan.png">
+                        <collision-poly>
+                            <point x="0.15" y="0.15" />
+                            <point x="0.5" y="0" />
+                            <point x="0.85" y="0.15" />
+                            <point x="1" y="0.5" />
+                            <point x="0.85" y="0.85" />
+                            <point x="0.5" y="1" />
+                            <point x="0.15" y="0.85" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tbKiriCopy" sid="595925410876592">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="432322911901237" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\tbKiri.png">
+                        <collision-poly>
+                            <point x="0.15" y="0.15" />
+                            <point x="0.5" y="0" />
+                            <point x="0.85" y="0.15" />
+                            <point x="1" y="0.5" />
+                            <point x="0.85" y="0.85" />
+                            <point x="0.5" y="1" />
+                            <point x="0.15" y="0.85" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tbLompatCopy" sid="129099675269282">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="245137524614144" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\tbLompat.png">
+                        <collision-poly>
+                            <point x="0.15" y="0.15" />
+                            <point x="0.5" y="0" />
+                            <point x="0.85" y="0.15" />
+                            <point x="1" y="0.5" />
+                            <point x="0.85" y="0.85" />
+                            <point x="0.5" y="1" />
+                            <point x="0.15" y="0.85" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Touch" sid="519077240792024">
+            <plugin id="Touch" />
+        </object-type>
+        <object-type name="enemyFloating_Copy" sid="460253527635059">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="575129424704192">
+                    <behavior id="Sin" />
+                </behavior-type>
+                <behavior-type name="Solid" sid="437879213342533">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="649158933994731" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemyFloating_1.png">
+                        <collision-poly>
+                            <point x="0.0178571" y="0.00312502" />
+                            <point x="0.97619" y="0.025" />
+                            <point x="0.97619" y="0.975" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0238095" y="0.975" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="enemyWalking_Copy" sid="410479324066097">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="move" sid="680228189626830" type="string" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="Platform" sid="681192478831233">
+                    <behavior id="Platform" />
+                </behavior-type>
+                <behavior-type name="Solid" sid="355238054438785">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="2" loop="1" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="973558025841429" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemyWalking_1.png" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemyWalking_2.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="enemyFlying_Copy" sid="594608756883514">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="125702485613994">
+                    <behavior id="Sin" />
+                </behavior-type>
+                <behavior-type name="Sine2" sid="856111406672541">
+                    <behavior id="Sin" />
+                </behavior-type>
+                <behavior-type name="Solid" sid="861589158771762">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="3" loop="1" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="362904421363580" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemyFlying_1.png">
+                        <collision-poly>
+                            <point x="0.109375" y="0.184211" />
+                            <point x="0.5" y="0.368421" />
+                            <point x="0.890625" y="0.184211" />
+                            <point x="0.734375" y="0.5" />
+                            <point x="0.734375" y="0.552632" />
+                            <point x="0.5" y="1" />
+                            <point x="0.265625" y="0.552632" />
+                            <point x="0.265625" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemyFlying_2.png">
+                        <collision-poly>
+                            <point x="0.21875" y="0.368421" />
+                            <point x="0.78125" y="0.368421" />
+                            <point x="0.984375" y="0.5" />
+                            <point x="0.734375" y="0.552632" />
+                            <point x="0.5" y="1" />
+                            <point x="0.265625" y="0.552632" />
+                            <point x="0.03125" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.511628" original-source="C:\Construct\Uts\assets\enemyFlying_3.png">
+                        <collision-poly>
+                            <point x="0.28125" y="0.418605" />
+                            <point x="0.5" y="0.325581" />
+                            <point x="0.71875" y="0.418605" />
+                            <point x="0.734375" y="0.488372" />
+                            <point x="0.734375" y="0.604651" />
+                            <point x="0.5" y="0.883721" />
+                            <point x="0.265625" y="0.604651" />
+                            <point x="0.265625" y="0.488372" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="enemySwimming_Copy" sid="406919093649329">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Bullet" sid="917887050339017">
+                    <behavior id="Bullet" />
+                </behavior-type>
+                <behavior-type name="Solid" sid="191653401568856">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="3" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="630005080505741" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemySwimming_1.png">
+                        <collision-poly>
+                            <point x="0.0454545" y="0.0625" />
+                            <point x="0.5" y="0" />
+                            <point x="0.886364" y="0.15625" />
+                            <point x="1" y="0.5" />
+                            <point x="0.886364" y="0.84375" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0454545" y="0.9375" />
+                            <point x="0.227273" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemySwimming_2.png">
+                        <collision-poly>
+                            <point x="0.295455" y="0.40625" />
+                            <point x="0.5" y="0" />
+                            <point x="0.886364" y="0.15625" />
+                            <point x="1" y="0.5" />
+                            <point x="0.886364" y="0.84375" />
+                            <point x="0.5" y="1" />
+                            <point x="0.295455" y="0.59375" />
+                            <point x="0.0454545" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemySwimming_3.png">
+                        <collision-poly>
+                            <point x="0.282609" y="0.40625" />
+                            <point x="0.5" y="0" />
+                            <point x="0.891304" y="0.15625" />
+                            <point x="1" y="0.5" />
+                            <point x="0.891304" y="0.84375" />
+                            <point x="0.5" y="1" />
+                            <point x="0.282609" y="0.59375" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="yellowJewelCopy" sid="903024861466403">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="921905814583097" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\yellowJewel.png">
+                        <collision-poly>
+                            <point x="0.166667" y="0.181818" />
+                            <point x="0.5" y="0.0454545" />
+                            <point x="0.833333" y="0.181818" />
+                            <point x="1" y="0.5" />
+                            <point x="0.791667" y="0.772727" />
+                            <point x="0.5" y="0.954545" />
+                            <point x="0.208333" y="0.772727" />
+                            <point x="0" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="GemsCopy" sid="306989839198175">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="490782470164434" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.509434" original-source="C:\Construct\Uts\assets\Gems.png">
+                        <collision-poly>
+                            <point x="0.16129" y="0.188679" />
+                            <point x="0.5" y="0" />
+                            <point x="0.854839" y="0.169811" />
+                            <point x="1" y="0.490566" />
+                            <point x="0.806452" y="0.773585" />
+                            <point x="0.5" y="1" />
+                            <point x="0.209677" y="0.754717" />
+                            <point x="0.0322581" y="0.490566" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="txjwl" sid="688978616832909">
+            <plugin id="TextBox" />
+        </object-type>
+        <object-type name="txtjwlCopy" sid="640009887370856">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="hudHeart_fullCopy" sid="575277804398106">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="479647371088376" speed="5">
+                    <frame duration="1" hotspotX="0.508197" hotspotY="0.509434" original-source="C:\Construct\Uts\assets\hudHeart_full.png">
+                        <collision-poly>
+                            <point x="0.0819672" y="0.0943396" />
+                            <point x="0.491803" y="0.0754717" />
+                            <point x="0.918033" y="0.0943396" />
+                            <point x="0.967213" y="0.490566" />
+                            <point x="0.786885" y="0.754717" />
+                            <point x="0.491803" y="0.981132" />
+                            <point x="0.213115" y="0.754717" />
+                            <point x="0.0327869" y="0.490566" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="txheartCopy" sid="800613767680339">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="keyCopy" sid="646058798063756">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="3" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="567680092194540" speed="0">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.509434" original-source="C:\Construct\Uts\assets\key1.png">
+                        <collision-poly>
+                            <point x="0.0853659" y="0.264151" />
+                            <point x="0.256098" y="0.490566" />
+                            <point x="0.0243902" y="0.924528" />
+                            <point x="0.0792683" y="0.490566" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.509434" original-source="C:\Construct\Uts\assets\key2.png">
+                        <collision-poly>
+                            <point x="0.0853659" y="0.264151" />
+                            <point x="0.5" y="0.113208" />
+                            <point x="0.609756" y="0.490566" />
+                            <point x="0.5" y="0.698113" />
+                            <point x="0.0243902" y="0.924528" />
+                            <point x="0.0792683" y="0.490566" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.503145" hotspotY="0.511111" original-source="C:\Construct\Uts\assets\key3.png">
+                        <collision-poly>
+                            <point x="0.0880503" y="0.311111" />
+                            <point x="0.496855" y="0.0666667" />
+                            <point x="0.962264" y="0.133333" />
+                            <point x="0.987421" y="0.488889" />
+                            <point x="0.918239" y="0.711111" />
+                            <point x="0.496855" y="0.733333" />
+                            <point x="0.0188679" y="0.933333" />
+                            <point x="0.0880503" y="0.488889" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="key2Copy" sid="599507932024051">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="971149833809164" speed="5">
+                    <frame duration="1" hotspotX="0.511111" hotspotY="0.511111" original-source="C:\Construct\Uts\assets\key.png">
+                        <collision-poly>
+                            <point x="0.311111" y="0.311111" />
+                            <point x="0.488889" y="0.0666667" />
+                            <point x="0.866667" y="0.133333" />
+                            <point x="0.933333" y="0.488889" />
+                            <point x="0.711111" y="0.711111" />
+                            <point x="0.488889" y="0.733333" />
+                            <point x="0.0666667" y="0.933333" />
+                            <point x="0.311111" y="0.488889" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="WindowCopy" sid="273698236547219">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="469225583091563" speed="5">
+                    <frame duration="1" hotspotX="0.500829" hotspotY="0.501171" original-source="C:\Users\User\Downloads\Window.png">
+                        <collision-poly>
+                            <point x="0.0116086" y="0.0163934" />
+                            <point x="0.499171" y="0.00234192" />
+                            <point x="0.985075" y="0.0210773" />
+                            <point x="0.980099" y="0.971897" />
+                            <point x="0.0165837" y="0.976581" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="completeCopy" sid="966483438399515">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="712209412681369" speed="5">
+                    <frame duration="1" hotspotX="0.501089" hotspotY="0.5" original-source="C:\Users\User\Downloads\complete.png">
+                        <collision-poly>
+                            <point x="0.0827887" y="0.311475" />
+                            <point x="0.498911" y="0" />
+                            <point x="0.917211" y="0.311475" />
+                            <point x="0.923747" y="0.5" />
+                            <point x="0.954248" y="0.827869" />
+                            <point x="0.498911" y="0.606557" />
+                            <point x="0.043573" y="0.836066" />
+                            <point x="0.0784314" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="txtuntasCopy" sid="758085950117597">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="TiledBackground3" sid="874308484344520">
+            <plugin id="TiledBg" />
+            <texture original-source="C:\Construct\Uts\assets\2313552c805e5b27ac587f7b7815e329.jpg" />
+        </object-type>
+        <object-type name="2313552c805e5b27ac587f7b7815e" sid="680933735577125">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="760688277000556" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\2313552c805e5b27ac587f7b7815e329.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="72198677a1bae9406473256ef5ea4c" sid="613714360883187">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="996963518630070" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501089" original-source="C:\Construct\Uts\assets\72198677a1bae9406473256ef5ea4c78.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite" sid="543605909747568">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="227198204429144" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\83a4338d5a61f9199002e0e21caa70c0.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite2" sid="591062812588251">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="348976592201061">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="725452035471166" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501333" original-source="C:\Construct\Uts\assets\1-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0.255255" y="0.453333" />
+                            <point x="0.5" y="0.341333" />
+                            <point x="0.746246" y="0.450667" />
+                            <point x="0.741742" y="0.498667" />
+                            <point x="0.732733" y="0.525333" />
+                            <point x="0.5" y="0.584" />
+                            <point x="0.267267" y="0.525333" />
+                            <point x="0.258258" y="0.498667" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TiledBackground4" sid="969021372988552">
+            <plugin id="TiledBg" />
+            <texture original-source="C:\Users\User\Downloads\83a4338d5a61f9199002e0e21caa70c0.jpg" />
+        </object-type>
+        <object-type name="Sprite3" sid="812280612563826">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="707579660436866" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\83a4338d5a61f9199002e0e21caa70c0.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite4Copy" sid="861137356092643">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="459973933517707">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="823102256416143" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501333" original-source="C:\Construct\Uts\assets\2-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0.253754" y="0.450667" />
+                            <point x="0.5" y="0.341333" />
+                            <point x="0.746246" y="0.450667" />
+                            <point x="0.741742" y="0.498667" />
+                            <point x="0.732733" y="0.525333" />
+                            <point x="0.5" y="0.584" />
+                            <point x="0.267267" y="0.525333" />
+                            <point x="0.258258" y="0.498667" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="SpriteFont" sid="784110566688494">
+            <plugin id="Spritefont2" />
+            <texture original-source="C:\Construct\Uts\assets\2313552c805e5b27ac587f7b7815e329.jpg" />
+        </object-type>
+        <object-type name="Sprite5Copy" sid="531131844840499">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="429762628229868" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\BGGame1.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite6Copy" sid="967585357498973">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="887753274019461">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="922128599651658" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501333" original-source="C:\Construct\Uts\assets\1-removebg-preview - Copy.png">
+                        <collision-poly>
+                            <point x="0.261261" y="0.464" />
+                            <point x="0.5" y="0.381333" />
+                            <point x="0.737237" y="0.466667" />
+                            <point x="0.743243" y="0.498667" />
+                            <point x="0.741742" y="0.541333" />
+                            <point x="0.5" y="0.648" />
+                            <point x="0.256757" y="0.544" />
+                            <point x="0.256757" y="0.498667" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite7Copy" sid="322564359204878">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="718731462454346" speed="5">
+                    <frame duration="1" hotspotX="0.501433" hotspotY="0.5" original-source="C:\Construct\Uts\assets\6268513d8ae78c6be4dec287eb769855-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0.117479" y="0.082" />
+                            <point x="0.498567" y="0.008" />
+                            <point x="0.882522" y="0.082" />
+                            <point x="0.971347" y="0.5" />
+                            <point x="0.782235" y="0.848" />
+                            <point x="0.498567" y="0.982" />
+                            <point x="0.418338" y="0.708" />
+                            <point x="0.00859599" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite8Copy" sid="601567084281136">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Flash" sid="864841758782279">
+                    <behavior id="Flash" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="354792652737996" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\c535a9a58552a93d79478907dff1f90c-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0.148" y="0.148" />
+                            <point x="0.844" y="0.156" />
+                            <point x="0.71" y="0.5" />
+                            <point x="0.71" y="0.71" />
+                            <point x="0.5" y="0.91" />
+                            <point x="0.292" y="0.708" />
+                            <point x="0.276" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite9Copy" sid="268689605601953">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Platform" sid="923208820814687">
+                    <behavior id="Platform" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="615083189947115" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.503817" original-source="C:\Construct\Uts\assets\fall.png">
+                        <collision-poly>
+                            <point x="0.184211" y="0.160305" />
+                            <point x="0.5" y="0.00763359" />
+                            <point x="0.692982" y="0.267176" />
+                            <point x="0.692982" y="0.496183" />
+                            <point x="0.929825" y="0.938931" />
+                            <point x="0.5" y="0.954198" />
+                            <point x="0.342105" y="0.70229" />
+                            <point x="0.149123" y="0.496183" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite10" sid="518504008034880">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="557071622974019">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="971633441041067" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\enemySwimming_1.png">
+                        <collision-poly>
+                            <point x="0.0454545" y="0.0625" />
+                            <point x="0.5" y="0" />
+                            <point x="0.886364" y="0.15625" />
+                            <point x="1" y="0.5" />
+                            <point x="0.886364" y="0.84375" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0454545" y="0.9375" />
+                            <point x="0.227273" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite11Copy" sid="635486070655931">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="568119340510373">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="652175048193931" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\tile2.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite12" sid="657780268239868">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="589592993793934" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\Uts\assets\tile15.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.5" y="0" />
+                            <point x="0.976563" y="0.0322581" />
+                            <point x="0.90625" y="0.494624" />
+                            <point x="0.695313" y="0.580645" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite13" sid="534179135218815">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="797158405665949" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\Uts\assets\tile13.png">
+                        <collision-poly>
+                            <point x="0.0234375" y="0.0322581" />
+                            <point x="0.5" y="0" />
+                            <point x="1" y="0" />
+                            <point x="1" y="1" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0.304688" y="0.580645" />
+                            <point x="0.09375" y="0.494624" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite14" sid="474974465383736">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Bullet" sid="925896757765237">
+                    <behavior id="Bullet" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="973597880284370" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501299" original-source="C:\Users\User\Downloads\236830349a338628c186def9f86a8e46-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.5" y="0.111688" />
+                            <point x="0.944089" y="0.0909091" />
+                            <point x="0.928115" y="0.498701" />
+                            <point x="0.846645" y="0.750649" />
+                            <point x="0.180511" y="0.706493" />
+                            <point x="0" y="0.498701" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite15Copy" sid="431876397706413">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Bullet" sid="623027021392939">
+                    <behavior id="Bullet" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="1" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="637658938462161" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\72b6fbc21e88064c936f9bf4775f768e-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0.176647" y="0.315508" />
+                            <point x="0.5" y="0.120321" />
+                            <point x="0.800898" y="0.355615" />
+                            <point x="0.875749" y="0.5" />
+                            <point x="0.89521" y="0.812834" />
+                            <point x="0.5" y="0.860963" />
+                            <point x="0.10479" y="0.812834" />
+                            <point x="0.100299" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Button" sid="156471620860950">
+            <plugin id="Button" />
+        </object-type>
+        <object-type name="Button2" sid="918363274788639">
+            <plugin id="Button" />
+        </object-type>
+        <object-type name="Mouse" sid="425866405049438">
+            <plugin id="Mouse" />
+        </object-type>
+        <object-type name="Sprite16" sid="815718300302899">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="541799678551866" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501299" original-source="C:\Users\User\Downloads\236830349a338628c186def9f86a8e46.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite17" sid="468831364178717">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="178540871066283" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\6397795295c2463b39390f09bbf28075.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Text" sid="187609328452154">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="Sprite18" sid="349496980114556">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="923532590546167" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Uts\assets\2313552c805e5b27ac587f7b7815e329.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite19Copy" sid="716735389578246">
+            <plugin id="Sprite" />
+            <effects>
+                <effect-type name="HardLight">
+                    <effect id="hardlight" />
+                </effect-type>
+            </effects>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="769754986710120" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\ad20a6144b99c8bb5d545009a183372d-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0.244444" y="0.244444" />
+                            <point x="0.5" y="0.177778" />
+                            <point x="0.875" y="0.5" />
+                            <point x="0.788889" y="0.788889" />
+                            <point x="0.5" y="0.655556" />
+                            <point x="0.211111" y="0.788889" />
+                            <point x="0.125" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite20Copy" sid="404928761961386">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="273284733900164" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite21" sid="119967663984393">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="882660338696475" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\4971edae0440288471345f65fe196173.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="EndScore" sid="613215068032566">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="jwlscoreCopy" sid="615407236745766">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="TiledBackground5" sid="286271399814565">
+            <plugin id="TiledBg" />
+            <texture original-source="C:\Users\User\Downloads\be0100f3579f1dcb831d76d3c96d3174.jpg" />
+        </object-type>
+        <object-type name="Sprite22" sid="261343129746901">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="bg" pingpong="0" repeatcount="1" repeatto="0" sid="163124954660815" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\be0100f3579f1dcb831d76d3c96d3174.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="BG" sid="416244694147129">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="backg" pingpong="0" repeatcount="1" repeatto="0" sid="200026930207425" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\8cd07c1aaec039b273f8896d72297e7d.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TimerTextCopy" sid="476541474054914">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="BGGame" sid="306055677404777">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="451034446215994" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Construct 2\assets\BGGame1.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite4" sid="807316380567173">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="604936848962426" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="bglayout2" sid="234179194270624">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="759656093530632" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\8cd07c1aaec039b273f8896d72297e7d.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="TextTime" sid="830788181421102">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="Timer" sid="610861031343113">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="TextT" sid="831732829299719">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="ES" sid="197267467622946">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="Sprite5" sid="239138908625598">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="209670147276315" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Mario\Animations\bglayout2\Default\000.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tanah" sid="572369034295735">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="230983666924658">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="545310688263755" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Mario\Animations\tile6\Default\000.png">
+                        <collision-poly>
+                            <point x="0.0234375" y="0.0234375" />
+                            <point x="1" y="0" />
+                            <point x="1" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tanah1" sid="923053538868789">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="635876024426023" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Mario\Animations\tile\Default\000.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.976563" y="0.0234375" />
+                            <point x="1" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tanahup" sid="408138558463633">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="808944147501832" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\Mario\Animations\tile3\Default\000.png">
+                        <collision-poly>
+                            <point x="0.0234375" y="0.0322581" />
+                            <point x="0.5" y="0" />
+                            <point x="1" y="0" />
+                            <point x="1" y="1" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0.304688" y="0.580645" />
+                            <point x="0.09375" y="0.494624" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tanahup1" sid="861164600363043">
+            <plugin id="gamepad" />
+        </object-type>
+        <object-type name="background2" sid="514440234265876">
+            <plugin id="TiledBg" />
+            <texture original-source="C:\Users\User\Downloads\mario\a227e24217f91a8453d650a1763bea84.jpg" />
+        </object-type>
+        <object-type name="backgroudn1" sid="810265189486058">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="806066927596439" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\mario\a227e24217f91a8453d650a1763bea84.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="mario" sid="390169897323073">
+            <plugin id="Tilemap" />
+            <texture original-source="C:\Construct\Animations\Player\stand\000.png" />
+            <tiles />
+        </object-type>
+        <object-type name="Sprite6" sid="113176455471097">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="4" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="771623979375743" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\Mario\Animations\PlayerCopy\jump\000.png">
+                        <collision-poly>
+                            <point x="0.232323" y="0.14375" />
+                            <point x="0.494949" y="0.03125" />
+                            <point x="0.787879" y="0.13125" />
+                            <point x="0.858586" y="0.5" />
+                            <point x="0.646465" y="0.78125" />
+                            <point x="0.494949" y="0.95625" />
+                            <point x="0.171717" y="0.89375" />
+                            <point x="0.161616" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\Mario\Animations\PlayerCopy\jump\003.png">
+                        <collision-poly>
+                            <point x="0.242424" y="0.15" />
+                            <point x="0.494949" y="0.0375" />
+                            <point x="0.79798" y="0.125" />
+                            <point x="0.959596" y="0.975" />
+                            <point x="0.494949" y="0.83125" />
+                            <point x="0.0808081" y="0.95" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\Mario\Animations\PlayerCopy\jump\004.png">
+                        <collision-poly>
+                            <point x="0.232323" y="0.14375" />
+                            <point x="0.494949" y="0.0375" />
+                            <point x="0.79798" y="0.125" />
+                            <point x="0.858586" y="0.5" />
+                            <point x="0.787879" y="0.86875" />
+                            <point x="0.494949" y="0.95" />
+                            <point x="0.373737" y="0.76875" />
+                            <point x="0.161616" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\Mario\Animations\PlayerCopy\jump\006.png">
+                        <collision-poly>
+                            <point x="0.232323" y="0.14375" />
+                            <point x="0.494949" y="0.03125" />
+                            <point x="0.79798" y="0.125" />
+                            <point x="0.868687" y="0.5" />
+                            <point x="0.656566" y="0.7875" />
+                            <point x="0.494949" y="0.98125" />
+                            <point x="0.282828" y="0.825" />
+                            <point x="0.161616" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite7" sid="375741529112238">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="925154051728621" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Construct\Mario\Animations\bglayout2\Default\000.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tiles" sid="263011452704835">
+            <plugin id="TiledBg" />
+            <texture />
+        </object-type>
+        <object-type name="tiless" sid="416580425314548">
+            <plugin id="TiledBg" />
+            <texture original-source="C:\Construct\Animations\tile\Default\000.png" />
+        </object-type>
+        <object-type name="tanah2" sid="400934203713201">
+            <plugin id="TiledBg" />
+            <behaviors>
+                <behavior-type name="Solid" sid="842898206378936">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <texture original-source="C:\Construct\Animations\tile6\Default\000.png" />
+        </object-type>
+        <object-type name="tnh" sid="716102692223671">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="596262079864988">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="335069172588050" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\Animations\tile2\Default\000.png">
+                        <collision-poly>
+                            <point x="0.0234375" y="0.0322581" />
+                            <point x="0.5" y="0" />
+                            <point x="1" y="0" />
+                            <point x="1" y="1" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0.304688" y="0.580645" />
+                            <point x="0.09375" y="0.494624" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="tnh1" sid="943748427714255">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="791731081827089">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="344534649621686" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505376" original-source="C:\Construct\Animations\tile2\Default\001.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.5" y="0" />
+                            <point x="0.976563" y="0.0322581" />
+                            <point x="0.90625" y="0.494624" />
+                            <point x="0.695313" y="0.580645" />
+                            <point x="0.5" y="0.806452" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="mario2" sid="657964233105941">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="833939774788257" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PremiumVector_SnowyMountainsFirTreesAndAStarrySkyPixelArtGame8BitRetroStyleBackdropSeamless" sid="904674078429442">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="565856996479980" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501416" original-source="C:\Users\User\Downloads\Premium Vector _ Snowy mountains fir trees and a starry sky Pixel art game  8 bit retro style backdrop Seamless.jfif" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="player2" sid="714305901854441">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="key" sid="406654684560116" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="Platform" sid="652469045322947">
+                    <behavior id="Platform" />
+                </behavior-type>
+                <behavior-type name="Flash" sid="338532828835957">
+                    <behavior id="Flash" />
+                </behavior-type>
+                <behavior-type name="Jumpthru" sid="919058830466555">
+                    <behavior id="jumpthru" />
+                </behavior-type>
+                <behavior-type name="ScrollTo" sid="806289946196057">
+                    <behavior id="scrollto" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="stand" pingpong="0" repeatcount="1" repeatto="0" sid="247890722260633" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Player.png">
+                        <collision-poly>
+                            <point x="0.0454545" y="0.29375" />
+                            <point x="0.838384" y="0.221875" />
+                            <point x="0.909091" y="0.978125" />
+                            <point x="0.308081" y="0.98125" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="7" loop="1" name="walk" pingpong="0" repeatcount="1" repeatto="0" sid="490193531735501" speed="8">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk1.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk2.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk3.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk4.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk5.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk6.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk7.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="jump" pingpong="0" repeatcount="1" repeatto="0" sid="845703541587829" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\JUMP.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="fall" pingpong="0" repeatcount="1" repeatto="0" sid="226749872418218" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.503817" original-source="C:\Construct\assets\fall.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="player3" sid="846582714667470">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="key" sid="759638993577632" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="Platform" sid="594942250422524">
+                    <behavior id="Platform" />
+                </behavior-type>
+                <behavior-type name="Flash" sid="643803323721205">
+                    <behavior id="Flash" />
+                </behavior-type>
+                <behavior-type name="Jumpthru" sid="839054936277501">
+                    <behavior id="jumpthru" />
+                </behavior-type>
+                <behavior-type name="ScrollTo" sid="940930283867315">
+                    <behavior id="scrollto" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="stand" pingpong="0" repeatcount="1" repeatto="0" sid="655891932528473" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Player.png">
+                        <collision-poly>
+                            <point x="0.0454545" y="0.29375" />
+                            <point x="0.838384" y="0.221875" />
+                            <point x="0.909091" y="0.978125" />
+                            <point x="0.308081" y="0.98125" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="7" loop="1" name="walk" pingpong="0" repeatcount="1" repeatto="0" sid="341560699564914" speed="8">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk1.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk2.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk3.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk4.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk5.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk6.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk7.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="jump" pingpong="0" repeatcount="1" repeatto="0" sid="754286415763741" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\JUMP.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="fall" pingpong="0" repeatcount="1" repeatto="0" sid="757277158734928" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.503817" original-source="C:\Construct\assets\fall.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="player4" sid="339676260510604">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="key" sid="959028141601872" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="Platform" sid="568685412185171">
+                    <behavior id="Platform" />
+                </behavior-type>
+                <behavior-type name="Flash" sid="229909697706975">
+                    <behavior id="Flash" />
+                </behavior-type>
+                <behavior-type name="Jumpthru" sid="940662973243072">
+                    <behavior id="jumpthru" />
+                </behavior-type>
+                <behavior-type name="ScrollTo" sid="678152530933302">
+                    <behavior id="scrollto" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="stand" pingpong="0" repeatcount="1" repeatto="0" sid="328750235501373" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Player.png">
+                        <collision-poly>
+                            <point x="0.0454545" y="0.29375" />
+                            <point x="0.838384" y="0.221875" />
+                            <point x="0.909091" y="0.978125" />
+                            <point x="0.308081" y="0.98125" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="7" loop="1" name="walk" pingpong="0" repeatcount="1" repeatto="0" sid="688066260641895" speed="8">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk1.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk2.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk3.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk4.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk5.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk6.png" />
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\Walk7.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="jump" pingpong="0" repeatcount="1" repeatto="0" sid="468983551275523" speed="5">
+                    <frame duration="1" hotspotX="0.50505" hotspotY="0.5" original-source="C:\Construct\assets\JUMP.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="fall" pingpong="0" repeatcount="1" repeatto="0" sid="480620172168477" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.503817" original-source="C:\Construct\assets\fall.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="a227e24217f91a8453d650a1763bea" sid="573877097829408">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="869036017131501" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\mario\a227e24217f91a8453d650a1763bea84.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="adf55b1534e2006bc9f0360f8882d" sid="827461181135584">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="623556483982344" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501211" original-source="C:\Users\User\Downloads\mario\adf55b1534e2006bc9f0360f8882d403.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="52358688e0fa23ba68073c68b3103d" sid="682602407393201">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="954232612276297" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.501672" original-source="C:\Users\User\Downloads\mario\52358688e0fa23ba68073c68b3103d88.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="8cd07c1aaec039b273f8896d72297e7d" sid="311408807624680">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="383953525816413" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\User\Downloads\8cd07c1aaec039b273f8896d72297e7d.jpg" />
+                </animation>
+            </animation-folder>
+        </object-type>
+    </object-folder>
+    <families />
+    <layout-folder>
+        <layout>cover.xml</layout>
+        <layout>GAME1_LO.xml</layout>
+        <layout>2.xml</layout>
+        <layout>4.xml</layout>
+        <layout>5.xml</layout>
+        <layout>3.xml</layout>
+        <layout>about.xml</layout>
+    </layout-folder>
+    <event-folder>
+        <event-sheet>Event sheet 1.xml</event-sheet>
+        <event-sheet>GAME1_ES.xml</event-sheet>
+        <event-sheet>about.xml</event-sheet>
+        <event-sheet>Game2_LO.xml</event-sheet>
+        <event-sheet>Game4_Lo.xml</event-sheet>
+        <event-sheet>Game5_Lo.xml</event-sheet>
+        <event-sheet>Event sheet 2.xml</event-sheet>
+    </event-folder>
+    <global-instances>
+        <global-instance type="Keyboard" uid="10" />
+        <global-instance type="Touch" uid="16">
+            <properties>
+                <use-mouse-input>Yes</use-mouse-input>
+            </properties>
+        </global-instance>
+        <global-instance type="Mouse" uid="50" />
+        <global-instance type="tanahup1" uid="136">
+            <properties>
+                <analog-deadzone>25</analog-deadzone>
+            </properties>
+        </global-instance>
+    </global-instances>
+    <sounds-folder />
+    <music-folder />
+    <files-folder>
+        <file-folder name="Icons">
+            <file name="icon-16.png" />
+            <file name="icon-32.png" />
+            <file name="icon-114.png" />
+            <file name="icon-128.png" />
+            <file name="icon-256.png" />
+            <file name="loading-logo.png" />
+        </file-folder>
+    </files-folder>
+</c2project>

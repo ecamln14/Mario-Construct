@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Event sheet 1</name>
+    <events>
+        <event-block sid="279771790355055">
+            <conditions>
+                <condition behavior="Platform" id="2" name="Is on floor" sid="544385793438243" type="Sprite9Copy" />
+            </conditions>
+            <actions>
+                <action behavior="Platform" id="7" name="Simulate control" sid="375953635681457" type="Sprite9Copy">
+                    <param id="0" name="Control">2</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="492215159509222">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="141548913475256" type="System" />
+            </conditions>
+            <actions>
+                <action behavior="Bullet" id="3" name="Set angle of motion" sid="630569034372818" type="Sprite15Copy">
+                    <param id="0" name="Angle">180</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="109315705482691">
+            <conditions>
+                <condition id="6" name="On object clicked" sid="373873741642170" type="Mouse">
+                    <param id="0" name="Mouse button">0</param>
+                    <param id="1" name="Click type">0</param>
+                    <param id="2" name="Object clicked">Sprite4Copy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="453328791140789" type="System">
+                    <param id="0" name="Layout">GAME1_LO</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="386856060061156">
+            <conditions>
+                <condition id="6" name="On object clicked" sid="606208215035324" type="Mouse">
+                    <param id="0" name="Mouse button">0</param>
+                    <param id="1" name="Click type">0</param>
+                    <param id="2" name="Object clicked">Sprite6Copy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-2" name="Go to layout" sid="767112080657424" type="System">
+                    <param id="0" name="Layout">about</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="123049297616818">
+            <conditions />
+            <actions />
+        </event-block>
+    </events>
+</c2eventsheet>

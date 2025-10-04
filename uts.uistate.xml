@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2uistate>
+    <!--This is a UI state file - its content describes the user interface settings when the project was last open.
+It is entirely optional and the project will load without it.  If you are placing the project under source control,
+you probably do not want to add any .uistate.xml files to the repository.-->
+    <configurations>
+        <active>
+            <configuration name="HTML5" />
+        </active>
+        <display name="HTML5" />
+    </configurations>
+    <open-tabs>
+        <layout order="0">GAME1_LO</layout>
+        <layout active="1" order="2">cover</layout>
+        <layout order="4">about</layout>
+        <layout order="7">3</layout>
+        <layout order="8">2</layout>
+        <layout order="9">5</layout>
+        <layout order="12">4</layout>
+        <event-sheet order="1">GAME1_ES</event-sheet>
+        <event-sheet order="3">Event sheet 1</event-sheet>
+        <event-sheet order="5">about</event-sheet>
+        <event-sheet order="6">Game2_LO</event-sheet>
+        <event-sheet order="10">Game4_Lo</event-sheet>
+        <event-sheet order="11">Event sheet 2</event-sheet>
+        <event-sheet order="13">Game5_Lo</event-sheet>
+    </open-tabs>
+    <properties>
+        <property expanded="1" name="About" />
+        <property expanded="1" name="Project settings" />
+        <property expanded="0" name="Window Size" />
+        <property expanded="1" name="Configuration Settings" />
+    </properties>
+    <families-expanded root="1" />
+    <folders-expanded>
+        <folder expanded="1" path="object-folder/" />
+        <folder expanded="1" path="layout-folder/" />
+        <folder expanded="1" path="event-folder/" />
+        <folder expanded="1" path="file-folder/" />
+        <folder expanded="1" path="sound-folder/" />
+        <folder expanded="1" path="music-folder/" />
+        <folder expanded="1" path="file-folder/Icons/" />
+        <folder expanded="1" path="animation-folder/tile/" />
+        <folder expanded="1" path="animation-folder/BGGameCopy/" />
+        <folder expanded="1" path="animation-folder/tile2Copy/" />
+        <folder expanded="1" path="animation-folder/tile3/" />
+        <folder expanded="1" path="animation-folder/tile4Copy/" />
+        <folder expanded="1" path="animation-folder/tile5Copy/" />
+        <folder expanded="1" path="animation-folder/tile6/" />
+        <folder expanded="1" path="animation-folder/player1/" />
+        <folder expanded="1" path="animation-folder/tbKananCopy/" />
+        <folder expanded="1" path="animation-folder/tbKiriCopy/" />
+        <folder expanded="1" path="animation-folder/tbLompatCopy/" />
+        <folder expanded="1" path="animation-folder/enemyFloating_Copy/" />
+        <folder expanded="1" path="animation-folder/enemyWalking_Copy/" />
+        <folder expanded="1" path="animation-folder/enemyFlying_Copy/" />
+        <folder expanded="1" path="animation-folder/enemySwimming_Copy/" />
+        <folder expanded="1" path="animation-folder/yellowJewelCopy/" />
+        <folder expanded="1" path="animation-folder/GemsCopy/" />
+        <folder expanded="1" path="animation-folder/hudHeart_fullCopy/" />
+        <folder expanded="1" path="animation-folder/keyCopy/" />
+        <folder expanded="1" path="animation-folder/key2Copy/" />
+        <folder expanded="1" path="animation-folder/WindowCopy/" />
+        <folder expanded="1" path="animation-folder/completeCopy/" />
+        <folder expanded="1" path="animation-folder/2313552c805e5b27ac587f7b7815e/" />
+        <folder expanded="1" path="animation-folder/72198677a1bae9406473256ef5ea4c/" />
+        <folder expanded="1" path="animation-folder/Sprite/" />
+        <folder expanded="1" path="animation-folder/Sprite2/" />
+        <folder expanded="1" path="animation-folder/Sprite3/" />
+        <folder expanded="1" path="animation-folder/Sprite4Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite5Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite6Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite7Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite8Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite9Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite10/" />
+        <folder expanded="1" path="animation-folder/Sprite11Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite12/" />
+        <folder expanded="1" path="animation-folder/Sprite13/" />
+        <folder expanded="1" path="animation-folder/Sprite14/" />
+        <folder expanded="1" path="animation-folder/Sprite15Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite16/" />
+        <folder expanded="1" path="animation-folder/Sprite17/" />
+        <folder expanded="1" path="animation-folder/Sprite18/" />
+        <folder expanded="1" path="animation-folder/Sprite19Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite20Copy/" />
+        <folder expanded="1" path="animation-folder/Sprite21/" />
+        <folder expanded="1" path="animation-folder/Sprite22/" />
+        <folder expanded="1" path="animation-folder/BG/" />
+        <folder expanded="1" path="animation-folder/BGGame/" />
+        <folder expanded="1" path="animation-folder/Sprite4/" />
+        <folder expanded="1" path="animation-folder/bglayout2/" />
+        <folder expanded="1" path="animation-folder/Sprite5/" />
+        <folder expanded="1" path="animation-folder/tanah/" />
+        <folder expanded="1" path="animation-folder/tanah1/" />
+        <folder expanded="1" path="animation-folder/tanahup/" />
+        <folder expanded="1" path="animation-folder/backgroudn1/" />
+        <folder expanded="1" path="animation-folder/Sprite6/" />
+        <folder expanded="1" path="animation-folder/Sprite7/" />
+        <folder expanded="1" path="animation-folder/tnh/" />
+        <folder expanded="1" path="animation-folder/tnh1/" />
+        <folder expanded="1" path="animation-folder/mario2/" />
+        <folder expanded="1" path="animation-folder/PremiumVector_SnowyMountainsFirTreesAndAStarrySkyPixelArtGame8BitRetroStyleBackdropSeamless/" />
+        <folder expanded="1" path="animation-folder/player2/" />
+        <folder expanded="1" path="animation-folder/player3/" />
+        <folder expanded="1" path="animation-folder/player4/" />
+        <folder expanded="1" path="animation-folder/a227e24217f91a8453d650a1763bea/" />
+        <folder expanded="1" path="animation-folder/adf55b1534e2006bc9f0360f8882d/" />
+        <folder expanded="1" path="animation-folder/52358688e0fa23ba68073c68b3103d/" />
+        <folder expanded="1" path="animation-folder/8cd07c1aaec039b273f8896d72297e7d/" />
+    </folders-expanded>
+</c2uistate>

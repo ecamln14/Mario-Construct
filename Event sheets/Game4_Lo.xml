@@ -1,0 +1,461 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Game4_Lo</name>
+    <events>
+        <variable constant="0" name="waktu2" sid="823058149748235" static="0" type="number">0</variable>
+        <variable constant="0" name="jwlscore3" sid="324521379656523" static="0" type="number">0</variable>
+        <variable constant="0" name="jwl3" sid="860807277825693" static="0" type="number">0</variable>
+        <variable constant="0" name="heart3" sid="464249752551322" static="0" type="number">3</variable>
+        <event-group description="" sid="254342043249138" title="player animation3" />
+        <event-block sid="114455727021197">
+            <conditions>
+                <condition behavior="Platform" id="8" name="On moved" sid="549686546384989" type="player1" />
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="766057080380452" type="player1">
+                    <param id="0" name="Animation">&quot;walk&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="523711856626805">
+            <conditions>
+                <condition behavior="Platform" id="7" name="On stopped" sid="217288713475413" type="player1" />
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="483389740816657" type="player1">
+                    <param id="0" name="Animation">&quot;stand&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="417055313670832">
+            <conditions>
+                <condition behavior="Platform" id="5" name="On jump" sid="550249126851984" type="player1" />
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="629446786541074" type="player1">
+                    <param id="0" name="Animation">&quot;jump&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="787410617520147">
+            <conditions>
+                <condition behavior="Platform" id="6" name="On fall" sid="759342209301080" type="player1" />
+            </conditions>
+            <actions>
+                <action id="4" name="Set animation" sid="562395943298801" type="player1">
+                    <param id="0" name="Animation">&quot;fall&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="670834014373695">
+            <conditions>
+                <condition behavior="Platform" id="9" name="On landed" sid="541994977616382" type="player1" />
+            </conditions>
+            <actions />
+            <sub-events>
+                <event-block sid="395023848963889">
+                    <conditions>
+                        <condition behavior="Platform" id="0" name="Is moving" sid="789352758485963" type="player1" />
+                    </conditions>
+                    <actions>
+                        <action id="4" name="Set animation" sid="736491237670737" type="player1">
+                            <param id="0" name="Animation">&quot;walk&quot;</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="270094286767593">
+                    <conditions>
+                        <condition behavior="Platform" id="0" inverted="1" name="Is moving" sid="779256215008909" type="player1" />
+                    </conditions>
+                    <actions>
+                        <action id="4" name="Set animation" sid="715986918705861" type="player1">
+                            <param id="0" name="Animation">&quot;stand&quot;</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-block>
+        <event-group description="" sid="232761922679998" title="player control3">
+            <sub-events>
+                <event-block any="1" sid="667894745531434">
+                    <conditions>
+                        <condition id="0" name="On key pressed" sid="333481592651661" type="Keyboard">
+                            <param id="0" name="Key">37</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="7" name="Set mirrored" sid="881437334744327" type="player1">
+                            <param id="0" name="State">0</param>
+                        </action>
+                        <action behavior="Platform" id="7" name="Simulate control" sid="867694972272509" type="player1">
+                            <param id="0" name="Control">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block any="1" sid="434533285613615">
+                    <conditions>
+                        <condition id="0" name="On key pressed" sid="656496597132039" type="Keyboard">
+                            <param id="0" name="Key">39</param>
+                        </condition>
+                        <condition id="4" name="Is touching object" sid="484303100984641" type="Touch">
+                            <param id="0" name="Object">tbKananCopy</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="7" name="Set mirrored" sid="767891306050758" type="player1">
+                            <param id="0" name="State">1</param>
+                        </action>
+                        <action behavior="Platform" id="7" name="Simulate control" sid="134414439758609" type="player1">
+                            <param id="0" name="Control">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-block any="1" sid="967636916748610">
+            <conditions>
+                <condition id="0" name="On key pressed" sid="533358005052892" type="Keyboard">
+                    <param id="0" name="Key">38</param>
+                </condition>
+                <condition id="3" name="On touched object" sid="991346693325748" type="Touch">
+                    <param id="0" name="Object">tbLompatCopy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Platform" id="7" name="Simulate control" sid="327933072533097" type="player1">
+                    <param id="0" name="Control">2</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="618217643262395">
+            <conditions>
+                <condition id="4" name="Is touching object" sid="524162232963348" type="Touch">
+                    <param id="0" name="Object">tbKiriCopy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="9" name="Set scale" sid="197751509177430" type="tbKiriCopy">
+                    <param id="0" name="Scale">0.9</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="596085348292436">
+            <conditions>
+                <condition id="4" name="Is touching object" sid="167648066935094" type="Touch">
+                    <param id="0" name="Object">tbKananCopy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="9" name="Set scale" sid="831609245106958" type="tbKananCopy">
+                    <param id="0" name="Scale">0.9</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="480291627113109">
+            <conditions>
+                <condition id="4" name="Is touching object" sid="619129851586006" type="Touch">
+                    <param id="0" name="Object">tbLompatCopy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="9" name="Set scale" sid="179968363161516" type="tbLompatCopy">
+                    <param id="0" name="Scale">0.9</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="820743682869407">
+            <conditions>
+                <condition id="1" name="On any touch end" sid="560152675777984" type="Touch" />
+            </conditions>
+            <actions>
+                <action id="9" name="Set scale" sid="824732374091509" type="tbKiriCopy">
+                    <param id="0" name="Scale">1</param>
+                </action>
+                <action id="9" name="Set scale" sid="952092576036919" type="tbKananCopy">
+                    <param id="0" name="Scale">1</param>
+                </action>
+                <action id="9" name="Set scale" sid="740392397192166" type="tbLompatCopy">
+                    <param id="0" name="Scale">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-group description="" sid="137366294117181" title="enemy3" />
+        <event-block sid="851668127104929">
+            <conditions>
+                <condition id="-3" name="Is on-screen" sid="174476824857929" type="enemyWalking_Copy" />
+            </conditions>
+            <actions />
+            <sub-events>
+                <event-block sid="925040671176231">
+                    <conditions>
+                        <condition id="-7" name="Compare instance variable" sid="996065031525776" type="enemyWalking_Copy">
+                            <param id="0" name="Instance variable">move</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">&quot;right&quot;</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action behavior="Platform" id="7" name="Simulate control" sid="329626705697577" type="enemyWalking_Copy">
+                            <param id="0" name="Control">1</param>
+                        </action>
+                    </actions>
+                    <sub-events>
+                        <event-block sid="578113089174044">
+                            <conditions>
+                                <condition behavior="Platform" id="10" name="Is by wall" sid="931430401929140" type="enemyWalking_Copy">
+                                    <param id="0" name="Side">1</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="-10" name="Set value" sid="637520750130024" type="enemyWalking_Copy">
+                                    <param id="0" name="Instance variable">move</param>
+                                    <param id="1" name="Value">&quot;left&quot;</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+                <event-block sid="719849352264181">
+                    <conditions>
+                        <condition id="-7" name="Compare instance variable" sid="303205482320037" type="enemyWalking_Copy">
+                            <param id="0" name="Instance variable">move</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">&quot;left&quot;</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action behavior="Platform" id="7" name="Simulate control" sid="342225670017355" type="enemyWalking_Copy">
+                            <param id="0" name="Control">0</param>
+                        </action>
+                    </actions>
+                    <sub-events>
+                        <event-block sid="573562148701351">
+                            <conditions>
+                                <condition behavior="Platform" id="10" name="Is by wall" sid="334635055728722" type="enemyWalking_Copy">
+                                    <param id="0" name="Side">0</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="-10" name="Set value" sid="604784627664171" type="enemyWalking_Copy">
+                                    <param id="0" name="Instance variable">move</param>
+                                    <param id="1" name="Value">&quot;right&quot;</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+            </sub-events>
+        </event-block>
+        <event-block sid="119373960978405">
+            <conditions>
+                <condition id="-3" name="Is on-screen" sid="420140369621477" type="enemySwimming_Copy" />
+            </conditions>
+            <actions>
+                <action behavior="Bullet" id="5" name="Set enabled" sid="260136779689438" type="enemySwimming_Copy">
+                    <param id="0" name="State">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="289215908338106">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="659295156150344" type="player1">
+                    <param id="0" name="Object">enemyFloating_Copy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Flash" id="0" name="Flash" sid="126191287442681" type="player1">
+                    <param id="0" name="&apos;On&apos; time">0.2</param>
+                    <param id="1" name="&apos;Off&apos; time">0.2</param>
+                    <param id="2" name="Duration">1.0</param>
+                </action>
+                <action id="-11" name="Subtract from" sid="742753212869595" type="System">
+                    <param id="0" name="Variable">heart</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="571453214823504">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="701701778783205" type="player1">
+                    <param id="0" name="Object">enemyFlying_Copy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Flash" id="0" name="Flash" sid="467738815799488" type="player1">
+                    <param id="0" name="&apos;On&apos; time">0.2</param>
+                    <param id="1" name="&apos;Off&apos; time">0.2</param>
+                    <param id="2" name="Duration">1.0</param>
+                </action>
+                <action id="-11" name="Subtract from" sid="775739858001466" type="System">
+                    <param id="0" name="Variable">heart</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="682367799650193">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="767966981826898" type="player1">
+                    <param id="0" name="Object">enemySwimming_Copy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Flash" id="0" name="Flash" sid="792768770169866" type="player1">
+                    <param id="0" name="&apos;On&apos; time">0.2</param>
+                    <param id="1" name="&apos;Off&apos; time">0.2</param>
+                    <param id="2" name="Duration">1.0</param>
+                </action>
+                <action id="-11" name="Subtract from" sid="872298213216089" type="System">
+                    <param id="0" name="Variable">heart</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="155051058788678">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="707942595479680" type="player1">
+                    <param id="0" name="Object">enemyWalking_Copy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action behavior="Flash" id="0" name="Flash" sid="152602135232715" type="player1">
+                    <param id="0" name="&apos;On&apos; time">0.2</param>
+                    <param id="1" name="&apos;Off&apos; time">0.2</param>
+                    <param id="2" name="Duration">1.0</param>
+                </action>
+                <action id="-11" name="Subtract from" sid="492258372095178" type="System">
+                    <param id="0" name="Variable">heart</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="474853444447138">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="905836198350600" type="player1">
+                    <param id="0" name="Object">yellowJewelCopy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="414022901486282" type="yellowJewelCopy" />
+                <action id="-10" name="Add to" sid="961767463114762" type="System">
+                    <param id="0" name="Variable">jwl</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+                <action id="0" name="Set text" sid="835665365050183" type="jwlscoreCopy">
+                    <param id="0" name="Text">&quot;EndScore:&quot; &amp; jwl</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="451688412249636">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="546019516835249" type="player1">
+                    <param id="0" name="Object">key2Copy</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="569566977273242" type="key2Copy" />
+                <action id="-11" name="Add to" sid="243695010767335" type="player1">
+                    <param id="0" name="Instance variable">key</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+                <action id="5" name="Set frame" sid="214823416482897" type="keyCopy">
+                    <param id="0" name="Frame number">player1.key</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="656638966956156">
+            <conditions>
+                <condition id="-6" name="Every X seconds" sid="698189890282549" type="System">
+                    <param id="0" name="Interval (seconds)">1.0</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-10" name="Add to" sid="161063689239294" type="System">
+                    <param id="0" name="Variable">waktu</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+                <action id="0" name="Set text" sid="788453116451516" type="TextTime">
+                    <param id="0" name="Text">waktu</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="668894057522834">
+            <conditions>
+                <condition id="-1" name="Every tick" sid="534169988098826" type="System" />
+            </conditions>
+            <actions>
+                <action id="0" name="Set text" sid="561797116380429" type="txtjwlCopy">
+                    <param id="0" name="Text">jwl</param>
+                </action>
+                <action id="0" name="Set text" sid="576062520022037" type="txheartCopy">
+                    <param id="0" name="Text">heart</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-group description="" sid="749548272620005" title="HUD3" />
+        <event-block sid="368096401672962">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="854523217999184" type="System" />
+            </conditions>
+            <actions>
+                <action id="-4" name="Set layer visible" sid="226352612284566" type="System">
+                    <param id="0" name="Layer">&quot;hud&quot;</param>
+                    <param id="1" name="Visibility">0</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="122150482908151">
+            <conditions>
+                <condition id="-7" name="Compare instance variable" sid="536731336317462" type="player1">
+                    <param id="0" name="Instance variable">key</param>
+                    <param id="1" name="Comparison">0</param>
+                    <param id="2" name="Value">3</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-4" name="Set layer visible" sid="661369198837839" type="System">
+                    <param id="0" name="Layer">&quot;hud&quot;</param>
+                    <param id="1" name="Visibility">1</param>
+                </action>
+                <action id="-16" name="Wait" sid="437083162368332" type="System">
+                    <param id="0" name="Seconds">2.0</param>
+                </action>
+                <action behavior="Platform" id="11" name="Set enabled" sid="680991527045467" type="player1">
+                    <param id="0" name="State">0</param>
+                </action>
+                <action id="-2" name="Go to layout" sid="548057795049601" type="System">
+                    <param id="0" name="Layout">4</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="564237434173811">
+            <conditions>
+                <condition id="-14" name="Compare variable" sid="859663968982993" type="System">
+                    <param id="0" name="Variable">heart</param>
+                    <param id="1" name="Comparison">3</param>
+                    <param id="2" name="Value">0</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-16" name="Wait" sid="956739611754169" type="System">
+                    <param id="0" name="Seconds">2</param>
+                </action>
+                <action id="-26" name="Restart layout" sid="727103212457649" type="System" />
+                <action id="-9" name="Set value" sid="198063565221349" type="System">
+                    <param id="0" name="Variable">heart</param>
+                    <param id="1" name="Value">3</param>
+                </action>
+                <action id="-9" name="Set value" sid="543644528534389" type="System">
+                    <param id="0" name="Variable">jwl</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>
